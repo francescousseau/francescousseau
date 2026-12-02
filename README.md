@@ -142,5 +142,7 @@ All credentials are also listed on [LinkedIn](https://www.linkedin.com/in/france
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-francescousseau-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francescousseau/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8394--7411-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8394-7411)
 [![Credly](https://img.shields.io/badge/Credly-credentials-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/francescousseau)
+[![Business email](https://img.shields.io/badge/Business_email-francescousseau%40faithful.com.br-D4AF37?style=flat-square&logo=maildotru&logoColor=white)](mailto:francescousseau@faithful.com.br)
+[![Email](https://img.shields.io/badge/Email-francescousseau%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:francescousseau@gmail.com)
 
-If you have a data or AI problem where the business case matters as much as the model, I'd like to hear about it. The best way to reach me is LinkedIn.
+If you have a data or AI problem where the business case matters as much as the model, I'd like to hear about it. You can reach me on LinkedIn or by email.

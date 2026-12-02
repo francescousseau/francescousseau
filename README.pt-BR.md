@@ -142,5 +142,7 @@ Todas as credenciais estão também no [LinkedIn](https://www.linkedin.com/in/fr
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-francescousseau-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francescousseau/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8394--7411-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8394-7411)
 [![Credly](https://img.shields.io/badge/Credly-credenciais-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/francescousseau)
+[![E-mail profissional](https://img.shields.io/badge/E--mail_profissional-francescousseau%40faithful.com.br-D4AF37?style=flat-square&logo=maildotru&logoColor=white)](mailto:francescousseau@faithful.com.br)
+[![E-mail](https://img.shields.io/badge/E--mail-francescousseau%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:francescousseau@gmail.com)
 
-Se você tem um problema de dados ou IA em que o caso de negócio importa tanto quanto o modelo, vou gostar de conversar. O melhor caminho é o LinkedIn.
+Se você tem um problema de dados ou IA em que o caso de negócio importa tanto quanto o modelo, vou gostar de conversar. Pode falar comigo pelo LinkedIn ou por e-mail.
